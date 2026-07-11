@@ -3,7 +3,7 @@ const mineflayer = require('mineflayer')
 const bot = mineflayer.createBot({
   host: '163.5.201.11', 
   port: 12857,             
-  username: 'Gojo_Wakana', 
+  username: '1+1=2', 
   auth: 'offline',         
   version: '1.21.8',
   checkTimeoutInterval: 60000
